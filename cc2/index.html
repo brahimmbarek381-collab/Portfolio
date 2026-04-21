@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio professionnel de Brahim Mbarek - Ingénieur Génie Civil">
+  <title>Brahim Mbarek — Ingénieur Génie Civil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <span> Vous êtes le Bienvenue dans Mon Site Web </span>
+  </div>
+</div>
+
+<main>
+
+<!-- HEADER -->
+<header id="top">
+  <div class="header-bg"></div>
+
+  <div class="top-bar">
+    <div class="visitor-badge">
+      <i class="fas fa-eye"></i>
+      <span id="visitor-count">0</span>
+      <span class="visitor-label" data-i18n="visitor-label">visiteurs</span>
+    </div>
+    <div class="top-actions">
+      <div class="language-selector">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-photo">
+      <img src="../Mon Photo/MON PHOTO.jpeg" alt="Brahim Mbarek">
+    </div>
+    <div class="hero-text">
+      <p class="hero-tag">Ingénieur En Génie Civil</p>
+      <h1>Brahim<br><span>Mbarek</span></h1>
+      <p class="hero-sub">BIM · Structures · Gestion de Projet</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-outline" data-i18n="contact-btn">Me contacter</a>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#about" data-i18n="about">À propos</a>
+    <a href="#education" data-i18n="education">Éducation</a>
+    <a href="#exp" data-i18n="exp">Expérience</a>
+    <a href="#skills" data-i18n="skills">Compétences</a>
+    <a href="#software" data-i18n="software">Logiciels</a>
+    <a href="#lang" data-i18n="lang">Langues</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact" data-i18n="contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <div class="section-label">01</div>
+  <h2 data-i18n="about">À propos</h2>
+  <div class="about-content">
+    <p data-i18n="about-text">Ingénieur en génie civil spécialisé dans le calcul des ouvrages
+       de génie civil, je dispose d'une expérience pratique en modélisation 
+       BIM et en suivi de chantier, en appliquant les meilleures pratiques 
+       en ingénierie structurelle et en gestion de projet.
+        Mon objectif est de contribuer à la réalisation de projets performants et durables,
+         tout en garantissant la qualité,
+        l'optimisation des coûts et le respect des normes en vigueur.</p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section reveal">
+  <div class="section-label">02</div>
+  <h2 data-i18n="education">Éducation</h2>
+
+  <div class="timeline">
+    <div class="timeline-item card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-badge">Master</span>
+        <h3 data-i18n="master">Master Professionnel en Génie Civil (2023-2025)</h3>
+        <p class="timeline-place"><i class="fas fa-map-marker-alt"></i> <span data-i18n="master-uni">Institut Supérieur des Sciences Appliquées – Tunisie</span></p>
+        <p class="timeline-desc" data-i18n="master-desc">Spécialisation : Calcul de structures et BIM</p>
+      </div>
+    </div>
+
+    <div class="timeline-item card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-badge"> Licence </span>
+        <h3 data-i18n="license"> Licence Génie Civil (2020-2023) </h3>
+        <p class="timeline-place"><i class="fas fa-map-marker-alt"></i> <span data-i18n="license-uni">ISM-BTPU Aleg – Mauritanie</span></p>
+        <p class="timeline-desc" data-i18n="license-desc">Formation théori-pratique en génie civil</p>
+      </div>
+    </div>
+
+    <div class="timeline-item card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-badge">Bac</span>
+        <h3 data-i18n="bac">Baccalauréat Scientifique - Mathématiques</h3>
+        <p class="timeline-place"><i class="fas fa-map-marker-alt"></i> <span data-i18n="bac-uni">Lycée d'Atar – Mauritanie</span></p>
+        <p class="timeline-desc" data-i18n="bac-desc">Fondations scientifiques solides</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="exp" class="section reveal">
+  <div class="section-label">03</div>
+  <h2 data-i18n="exp">Expériences Professionnelles</h2>
+
+  <div class="exp-grid">
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="../ENTREPRISE LOGO/ECE.LOGO.jpeg" alt="Logo ECE" class="company-logo">
+        <div>
+          <h3>ECE</h3>
+          <span class="exp-tag current-tag" data-i18n="current">Poste actuel</span>
+        </div>
+      </div>
+      <p data-i18n="ece-desc">Etude des structures , Mise en place et coordination des études BIM pour les projets en cours. Suivi des chantiers   .</p>
+    </div>
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="../ENTREPRISE LOGO/CADG.ENGENERING.png" alt="Logo CADG Engineering" class="company-logo">
+        <div>
+          <h3>CADG Engineering</h3>
+          <span class="exp-tag">du 01-07-2025 au 01-08-2025</span>
+        </div>
+      </div>
+      <p><strong data-i18n="project-label">Projet :</strong> <span data-i18n="cadg-project">Construction d'un Centrale électrique 225KV à Atar</span></p>
+      <p class="exp-tags-row" data-i18n="cadg-desc"> · gestion du projet · Suivi de chantier</p>
+    </div>
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="../ENTREPRISE LOGO/polychangda.jpeg" alt="Logo Polychangda" class="company-logo">
+        <div>
+          <h3>Polychangda</h3>
+          <span class="exp-tag">2022-2023 durée 3 mois</span>
+        </div>
+      </div>
+      <p><strong data-i18n="project-label">Projet :</strong> <span data-i18n="poly-project">Pont Bamako</span></p>
+      <p class="exp-tags-row" data-i18n="poly-desc">· Stage aide Conducteur de travaux · Coordination · Contrôle qualité</p>
+    </div>
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="../ENTREPRISE LOGO/BISTP.jpeg" alt="Logo BIS-TP" class="company-logo">
+        <div>
+          <h3>BIS-TP</h3>
+          <span class="exp-tag">2021-2022 durée 2 mois</span>
+        </div>
+      </div>
+      <p><strong data-i18n="project-label">Projet :</strong> <span data-i18n="bis-project">Construction d'unCentre de données à Nouakchott</span></p>
+      <p class="exp-tags-row" data-i18n="bis-desc">Stage aide Conducteur de travaux  </p>
+    </div>
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="../ENTREPRISE LOGO/CEDES.LOGO.jpeg" alt="Logo CDES" class="company-logo">
+        <div>
+          <h3>CDES</h3>
+          <span class="exp-tag">2020-2021 durée 2 mois</span>
+        </div>
+      </div>
+      <p><strong data-i18n="project-label">Projet :</strong> <span data-i18n="cdes-project">Construction d'un Extension Hôtel R+5</span></p>
+      <p class="exp-tags-row" data-i18n="cdes-desc">Stage Ouvrier Bâtiment</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+  <div class="section-label">04</div>
+  <h2 data-i18n="skills">Compétences Principales</h2>
+  <div class="skills-grid">
+    <div class="skill-chip"><i class="fas fa-drafting-compass"></i> <span data-i18n="skill1">Calcul de structures des ouvrage de genie civil avec le concept BIM</span></div>
+    <div class="skill-chip"><i class="fas fa-hard-hat"></i> <span data-i18n="skill2">Suivi et gestion chantier</span></div>
+
+    <div class="skill-chip"><i class="fas fa-check-circle"></i> <span data-i18n="skill6">Control technique</span></div>
+    <div class="skill-chip"><i class="fas fa-chalkboard"></i> <span data-i18n="skill7">Professeur Math Physique Niveau lycée</span></div>
+    <div class="skill-chip"><i class="fas fa-graduation-cap"></i> <span data-i18n="skill8">Formateur en logiciels de génie civil(Autodesk Revit Structure et Autodesk Robot Structural Analysis)</span></div>
+    <div class="skill-chip"><i class="fas fa-code"></i> <span data-i18n="skill9">Notions fondamentales en programmation (HTML, CSS, JavaScript et Python)</span></div>
+  </div>
+</section>
+
+<!-- SOFTWARE -->
+<section id="software" class="section reveal">
+  <div class="section-label">05</div>
+  <h2 data-i18n="software">Outils et logiciels d'ingénierie</h2>
+  <ul class="software-list">
+    <li class="software-item">
+      <i class="fas fa-cube"></i>
+      <span data-i18n="soft1">Autodesk Revit </span>
+    </li>
+    <li class="software-item">
+      <i class="fas fa-calculator"></i>
+      <span data-i18n="soft2">AutodeskRobot Structural Analysis</span>
+    </li>
+    <li class="software-item">
+      <i class="fas fa-pen-ruler"></i>
+      <span data-i18n="soft3">AutoCAD 2D/3D</span>
+    </li>
+    <li class="software-item">
+      <i class="fas fa-chart-bar"></i>
+      <span data-i18n="soft4">Graitec</span>
+    </li>
+    <li class="software-item">
+      <i class="fas fa-palette"></i>
+      <span data-i18n="soft6">Canva (Design)</span>
+    </li>
+  </ul>
+</section>
+
+<!-- LANGUES -->
+<section id="lang" class="section reveal">
+  <div class="section-label">06</div>
+  <h2 data-i18n="lang">Langues</h2>
+  <div class="lang-list">
+    <div class="language">
+      <div class="lang-header">
+        <p data-i18n="ar-text">🇸🇦 Arabe</p>
+        <span>82%</span>
+      </div>
+      <div class="bar"><div class="fill" data-width="82%"></div></div>
+    </div>
+    <div class="language">
+      <div class="lang-header">
+        <p data-i18n="fr-text">🇫🇷 Français</p>
+        <span>55%</span>
+      </div>
+      <div class="bar"><div class="fill" data-width="55%"></div></div>
+    </div>
+    <div class="language">
+      <div class="lang-header">
+        <p data-i18n="en-text">🇬🇧 Anglais</p>
+        <span>36%</span>
+      </div>
+      <div class="bar"><div class="fill" data-width="36%"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+  <div class="section-label">07</div>
+  <h2>Projets Réalisés</h2>
+  <div class="project-grid">
+    <div class="project-card card">
+      <div class="project-icon"><i class="fas fa-file-pdf"></i></div>
+      <h3>Projet 1</h3>
+      <p>Document technique / rapport de projet</p>
+      <a class="project-btn" href="../My-Projects/Project1.pdf" target="_blank">
+        <i class="fas fa-external-link-alt"></i> Ouvrir
+      </a>
+    </div>
+    <div class="project-card card">
+      <div class="project-icon"><i class="fas fa-file-pdf"></i></div>
+      <h3>Projet 2</h3>
+      <p>Document technique / rapport de projet</p>
+      <a class="project-btn" href="../My-Projects/Project2.pdf" target="_blank">
+        <i class="fas fa-external-link-alt"></i> Ouvrir
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <div class="section-label">08</div>
+  <h2 data-i18n="contact">Parlez-moi! 💬</h2>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-item">
+        <i class="fas fa-phone"></i>
+        <div>
+          <span data-i18n="phone">Téléphone</span>
+          <strong>+222 42 36 45 19</strong>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <span data-i18n="email">Email</span>
+          <strong><a href="mailto:brahimmbarek91@gmail.com">brahimmbarek91@gmail.com</a></strong>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <span data-i18n="location">Localisation</span>
+          <strong>Atar – Mauritanie</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="social">
+      <a href="https://wa.me/22242364519" target="_blank" class="social-link whatsapp" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span data-i18n="whatsapp">WhatsApp</span>
+      </a>
+      <a href="https://linkedin.com" target="_blank" class="social-link linkedin" title="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+        <span data-i18n="linkedin">LinkedIn</span>
+      </a>
+      <a href="https://facebook.com" target="_blank" class="social-link facebook" title="Facebook">
+        <i class="fab fa-facebook"></i>
+        <span data-i18n="facebook">Facebook</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#top" class="back-top"><i class="fas fa-arrow-up"></i></a>
+  <p data-i18n="footer">© 2026 Brahim Mbarek | Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
